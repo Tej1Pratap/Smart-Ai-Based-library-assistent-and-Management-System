@@ -35,3 +35,10 @@ bin/
 backend.zip
 tmp/
 temp/
+
+# Credentials and secrets
+login.json
+backend/login.json
+.env
+.env.*
+
