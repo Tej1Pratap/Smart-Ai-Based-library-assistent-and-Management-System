@@ -17,15 +17,21 @@ public class DataInitializer implements CommandLineRunner {
     @Autowired
     private BookRepository bookRepository;
 
+    @org.springframework.beans.factory.annotation.Value("${admin.email:admin@library.com}")
+    private String defaultAdminEmail;
+
+    @org.springframework.beans.factory.annotation.Value("${admin.password:AdminPassword123}")
+    private String defaultAdminPassword;
+
     @Override
     public void run(String... args) throws Exception {
         System.out.println("Checking data initialization...");
         
-        if (userRepository.findByEmail("tejpratap11102@gmail.com").isEmpty()) {
+        if (userRepository.findByEmail(defaultAdminEmail).isEmpty()) {
             User admin = new User();
             admin.setUsername("Admin");
-            admin.setEmail("tejpratap11102@gmail.com");
-            admin.setPassword("Tej@11");
+            admin.setEmail(defaultAdminEmail);
+            admin.setPassword(defaultAdminPassword);
             admin.setRole("ADMIN");
             admin.setName("System Admin");
             userRepository.save(admin);
