@@ -15,11 +15,6 @@ Designed for modern educational institutes, this system utilizes **Role-Based Ac
 
 Below are previews of the system interface. 
 
-To display your own screenshots on GitHub:
-1. Create a folder named `screenshots` in the root of your project.
-2. Save your screenshots inside that folder as `dashboard_preview.png`, `ai_assistant_preview.png`, `pdf_reader_preview.png`, and `payment_preview.png`.
-3. When you push your code to GitHub, the images will automatically load below!
-
 | **Dashboard Overview (Midnight Theme)** | **AI Book Scanner & OCR Workspace** |
 |:---:|:---:|
 | ![Dashboard Dashboard Preview](screenshots/dashboard_preview.png) | ![AI Assistant Workspace Preview](screenshots/ai_assistant_preview.png) |
